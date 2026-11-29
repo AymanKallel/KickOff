@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>League table | Kickoff</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../index.html">Kickoff</a>
+    <button id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="../index.html">Scores</a>
+      <a href="../pages/standings.html" aria-current="page">Standings</a>
+      <a href="../pages/contact.html">Contact</a>
+      <button id="theme">Dark / Light</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Premier League table</h1>
+    <div class="scroll">
+    <table>
+      <caption>Premier League standings, sample data</caption>
+      <thead>
+        <tr><th scope="col">#</th><th scope="col">Team</th><th scope="col">P</th><th scope="col">W</th><th scope="col">D</th><th scope="col">L</th><th scope="col">GD</th><th scope="col">Pts</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Arsenal</td><td>12</td><td>9</td><td>2</td><td>1</td><td>+17</td><td>29</td></tr>
+        <tr><td>2</td><td>Man City</td><td>12</td><td>8</td><td>2</td><td>2</td><td>+15</td><td>26</td></tr>
+        <tr><td>3</td><td>Liverpool</td><td>12</td><td>8</td><td>1</td><td>3</td><td>+11</td><td>25</td></tr>
+        <tr><td>4</td><td>Chelsea</td><td>12</td><td>7</td><td>3</td><td>2</td><td>+11</td><td>24</td></tr>
+        <tr><td>5</td><td>Newcastle</td><td>12</td><td>6</td><td>3</td><td>3</td><td>+6</td><td>21</td></tr>
+        <tr><td>6</td><td>Aston Villa</td><td>12</td><td>6</td><td>2</td><td>4</td><td>+3</td><td>20</td></tr>
+        <tr><td>7</td><td>Tottenham</td><td>12</td><td>5</td><td>3</td><td>4</td><td>+1</td><td>18</td></tr>
+        <tr><td>8</td><td>Man United</td><td>12</td><td>4</td><td>3</td><td>5</td><td>-3</td><td>15</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <img src="../images/trophy.svg" alt="Golden trophy" width="120" height="120" loading="lazy">
+    <p class="note">Sample data. Points = 3 x wins + 1 x draws.</p>
+  </main>
+  <footer>
+    <p>Kickoff is a student demo. Scores are sample data, not real results.</p>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
