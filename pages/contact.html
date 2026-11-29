@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Kickoff</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../index.html">Kickoff</a>
+    <button id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="../index.html">Scores</a>
+      <a href="../pages/standings.html">Standings</a>
+      <a href="../pages/contact.html" aria-current="page">Contact</a>
+      <button id="theme">Dark / Light</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact us</h1>
+    <form id="form" novalidate>
+      <label for="name">Name</label>
+      <input id="name" type="text">
+      <p class="error" id="e-name"></p>
+      <label for="email">Email</label>
+      <input id="email" type="email">
+      <p class="error" id="e-email"></p>
+      <label for="message">Message</label>
+      <textarea id="message" rows="5"></textarea>
+      <p class="error" id="e-message"></p>
+      <button type="submit">Send message</button>
+      <p class="success" id="success"></p>
+    </form>
+    <img src="../images/ball.svg" alt="Football" width="120" height="120" loading="lazy">
+  </main>
+  <footer>
+    <p>Kickoff is a student demo. Scores are sample data, not real results.</p>
+  </footer>
+  <script src="../js/main.js"></script>
+  <script src="../js/form.js"></script>
+</body>
+</html>
