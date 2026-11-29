@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live football scores | Kickoff</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Kickoff</a>
+    <button id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="index.html" aria-current="page">Scores</a>
+      <a href="pages/standings.html">Standings</a>
+      <a href="pages/contact.html">Contact</a>
+      <button id="theme">Dark / Light</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Football scores</h1>
+    <img class="hero" src="images/hero.svg" alt="Illustration of a football pitch with a ball on the center circle" width="800" height="240">
+    <div class="filters">
+      <button class="filter" data-status="all">All</button>
+      <button class="filter" data-status="live">Live</button>
+      <button class="filter" data-status="finished">Finished</button>
+      <button class="filter" data-status="upcoming">Upcoming</button>
+    </div>
+    <h2>Premier League</h2>
+    <article class="match" data-status="live">
+      <h3 class="sr">Arsenal vs Chelsea</h3>
+      <span class="time live">67&#39;</span>
+      <div class="teams">
+        <p><span class="badge" style="background:#EF0107">ARS</span> Arsenal</p>
+        <p><span class="badge" style="background:#034694">CHE</span> Chelsea</p>
+      </div>
+      <strong class="score">2 - 1</strong>
+    </article>
+    <article class="match" data-status="live">
+      <h3 class="sr">Liverpool vs Man City</h3>
+      <span class="time live">54&#39;</span>
+      <div class="teams">
+        <p><span class="badge" style="background:#C8102E">LIV</span> Liverpool</p>
+        <p><span class="badge light" style="background:#6CABDD">MCI</span> Man City</p>
+      </div>
+      <strong class="score">1 - 1</strong>
+    </article>
+    <article class="match" data-status="upcoming">
+      <h3 class="sr">Tottenham vs Man United</h3>
+      <span class="time">20:30</span>
+      <div class="teams">
+        <p><span class="badge" style="background:#132257">TOT</span> Tottenham</p>
+        <p><span class="badge" style="background:#DA291C">MUN</span> Man United</p>
+      </div>
+      <strong class="score">-</strong>
+    </article>
+    <h2>La Liga</h2>
+    <article class="match" data-status="finished">
+      <h3 class="sr">Real Madrid vs Barcelona</h3>
+      <span class="time">FT</span>
+      <div class="teams">
+        <p><span class="badge" style="background:#5B3FD1">RMA</span> Real Madrid</p>
+        <p><span class="badge" style="background:#A50044">BAR</span> Barcelona</p>
+      </div>
+      <strong class="score">3 - 2</strong>
+    </article>
+    <h2>Serie A</h2>
+    <article class="match" data-status="finished">
+      <h3 class="sr">Inter vs Milan</h3>
+      <span class="time">FT</span>
+      <div class="teams">
+        <p><span class="badge" style="background:#0068A8">INT</span> Inter</p>
+        <p><span class="badge" style="background:#FB090B">MIL</span> Milan</p>
+      </div>
+      <strong class="score">1 - 1</strong>
+    </article>
+    <article class="match" data-status="upcoming">
+      <h3 class="sr">Juventus vs Napoli</h3>
+      <span class="time">20:45</span>
+      <div class="teams">
+        <p><span class="badge" style="background:#222222">JUV</span> Juventus</p>
+        <p><span class="badge light" style="background:#12A0D7">NAP</span> Napoli</p>
+      </div>
+      <strong class="score">-</strong>
+    </article>
+    <h2>Ligue 1</h2>
+    <article class="match" data-status="live">
+      <h3 class="sr">PSG vs Marseille</h3>
+      <span class="time live">78&#39;</span>
+      <div class="teams">
+        <p><span class="badge" style="background:#004170">PSG</span> PSG</p>
+        <p><span class="badge light" style="background:#2FAEE0">OM</span> Marseille</p>
+      </div>
+      <strong class="score">2 - 0</strong>
+    </article>
+    <h2>Bundesliga</h2>
+    <article class="match" data-status="finished">
+      <h3 class="sr">Bayern vs Dortmund</h3>
+      <span class="time">FT</span>
+      <div class="teams">
+        <p><span class="badge" style="background:#DC052D">BAY</span> Bayern</p>
+        <p><span class="badge" style="background:#1A1A1A">BVB</span> Dortmund</p>
+      </div>
+      <strong class="score">4 - 2</strong>
+    </article>
+  </main>
+  <footer>
+    <p>Kickoff is a student demo. Scores are sample data, not real results.</p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/filter.js"></script>
+</body>
+</html>
